@@ -1,0 +1,26 @@
+# OS
+.DS_Store
+Thumbs.db
+Ehthumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Env
+.env
+.env.local
+
+# Editors
+.vscode/
+.idea/
+
+# Node
+node_modules/
+
+# Builds
+build/
+dist/
+
+# Cache
+.cache/
